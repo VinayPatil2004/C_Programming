@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "e:/LBAssignment/Assignment_18",
-      "program": "e:/LBAssignment/Assignment_18/build/Debug/outDebug",
+      "cwd": "c:/LB/LB_Assignments/C_Programming/Assignments/Assignment_18",
+      "program": "c:/LB/LB_Assignments/C_Programming/Assignments/Assignment_18/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
